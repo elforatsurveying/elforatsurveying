@@ -1,0 +1,19 @@
+{
+  "name": "شركة الفرات للتقييم والخدمات الهندسية | Elforat Valuation & Engineering Services",
+  "short_name": "الفرات للمساحة",
+  "description": "نظام إدارة الأجهزة والمعدات المساحية | Surveying Equipment Management",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101a24",
+  "theme_color": "#101a24",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

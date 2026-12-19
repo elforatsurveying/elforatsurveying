@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+<defs>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d99f"/><stop offset=".5" stop-color="#c59655"/><stop offset="1" stop-color="#80613b"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9d4ce"/><stop offset=".5" stop-color="#5d8585"/><stop offset="1" stop-color="#294953"/></linearGradient>
+<pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" stroke="#a9c6b8" stroke-opacity=".15"/></pattern>
+<radialGradient id="halo"><stop stop-color="#d6ad68" stop-opacity=".22"/><stop offset="1" stop-color="#d6ad68" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#grid)"/><ellipse cx="800" cy="480" rx="650" ry="480" fill="url(#halo)"/>
+<g stroke="#b6d1c7" stroke-opacity=".2" stroke-width="2"><path d="M-80 780Q190 580 390 710T810 665T1190 560T1690 600"/><path d="M-80 820Q190 620 390 750T810 705T1190 600T1690 640"/><path d="M-80 860Q190 660 390 790T810 745T1190 640T1690 680"/><path d="M-80 900Q190 700 390 830T810 785T1190 680T1690 720"/><circle cx="390" cy="710" r="8"/><circle cx="810" cy="665" r="8"/><circle cx="1190" cy="560" r="8"/></g>
+<g opacity=".75" stroke="url(#brass)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M1240 510L1100 965M1240 510L1385 965M1240 510V965" stroke-width="9"/><path d="M1160 460H1320L1355 520L1315 585H1165L1125 520Z" fill="#263e45"/><path d="M1185 460V350Q1185 320 1215 320H1265Q1295 320 1295 350V460" fill="#29464d"/><rect x="1180" y="365" width="120" height="82" rx="18" fill="#172d35"/><circle cx="1240" cy="406" r="30" stroke="#d6ad68" stroke-width="8" fill="#183c43"/><circle cx="1240" cy="406" r="12" fill="#8ec8bb" stroke="none"/><path d="M1225 320V278H1255V320M1190 470H1290" stroke-width="7"/></g>
+<g stroke="#d6ad68" stroke-width="3" opacity=".65"><circle cx="1240" cy="406" r="62"/><path d="M1240 406H1490M1490 406l-20-13m20 13-20 13"/></g><text x="1100" y="930" fill="#e7c58c" opacity=".7" font-family="Arial,sans-serif" font-size="25" letter-spacing="5">TOTAL STATION</text>
+<g opacity=".6" stroke="url(#steel)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M280 430V900M280 560L205 900M280 560L350 900" stroke-width="8"/><rect x="230" y="335" width="100" height="105" rx="22" fill="#294b52"/><path d="M245 335Q280 260 315 335M280 260V215" stroke-width="8"/><path d="M258 370H302M258 398H302" stroke-width="5"/></g>
+<g stroke="#8fc8bb" stroke-width="3" opacity=".6"><circle cx="280" cy="210" r="28"/><circle cx="280" cy="210" r="9" fill="#8fc8bb"/><path d="M280 160V125M230 210H195M330 210H365"/></g><text x="155" y="950" fill="#b8d3c7" opacity=".7" font-family="Arial,sans-serif" font-size="25" letter-spacing="5">GNSS / GPS</text>
+<g stroke="#d6ad68" stroke-width="3" opacity=".5"><path d="M700 250V420M615 335H785M680 335H720M700 315V355"/><circle cx="700" cy="335" r="46"/><path d="M850 690l65-38 65 38-65 38zM915 652v76"/><path d="M470 510h100M520 460v100"/></g>
+<g fill="#d8c49d" opacity=".55" font-family="Arial,sans-serif" font-size="21" letter-spacing="3"><text x="610" y="455">FIELD SURVEY</text><text x="820" y="620">E 500000</text><text x="470" y="435">N 3300000</text></g>
+</svg>
